@@ -1,6 +1,6 @@
 ---
 title: student info - dr troy kaighin astarte
-date: 2026-11-16
+date: 2026-12-08
 ---
 
 # troy astarte office info
@@ -8,24 +8,18 @@ date: 2026-11-16
 this is the place to find information about how and when to meet me. 
 useful for project students, tutees, and those looking for support on one of my modules. 
 
-17th november 2026 i am working from home due to illness and therefore not holding office hours.
-
 **please note** since 2026-08-01 i no longer work on wednesdays. 
 i am on a 0.8FTE contract. 
 my no work day will be thursday intead of wednesday on the following dates:
 
 * 11th march 2027
 
-september till december 2026 is hell. 
-i'll do my best but i'm not going to be quick on emails and may not just be able to drop in unless it's drop in hours.
-
-
 ---
 
 ## planned time away 
 
-from 14th december 2026 i will be on annual leave until the re-opening of university. 
-i might even have some time off in january too. (imagine)
+from 14th december 2026 i will be on annual leave until 11th january 2027.
+i may occasionally do bits and pieces of work but i do not guarantee any email responses.
 
 ---
 
@@ -35,19 +29,19 @@ office hours depend on your need.
 if you are a project student, please [book a meeting](#book-to-see-me). 
 if you are looking for the head of year 3, choose any of the below options; you can even straight up email me but i won't necessarily be available immediately. 
 
-### csc309 & cs-107
+### csc309 
 
-tuesdays and thursdays 10 - 11:00.
+tbc in tb2.
 
-### cs-115
+### cs-129
 
-module is dead and i don't co-ordinate the replacement.
-  
+tbc in tb2. 
+
 ---
 
 ## second-year project students
 
-we meet on thursdays at 1430, every two weeks since 15th october
+tbc in tb2.
 
 ---
 
