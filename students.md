@@ -10,9 +10,11 @@ useful for project students, tutees, and those looking for support on one of my 
 
 **please note** since 2026-08-01 i no longer work on wednesdays. 
 i am on a 0.8FTE contract. 
-my no work day will be thursday intead of wednesday on the following dates:
 
-* 11th march 2027
+my no work day will be different on the following dates:
+
+* 19th january (tuesday)
+* 11th march (thursday)
 
 ---
 
